@@ -1,0 +1,77 @@
+body{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+
+}
+.main{
+height:100vh ;
+width:100% ;
+
+display: flex;
+justify-content:end ;
+align-items: center;
+}
+
+.left{
+    height: 100%;
+    width: 50%;
+    background-image:url(/images/pexels-julias-torten-und-tortchen-434418-31001122\ \(1\).jpg) ;
+background-size: cover;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+
+.left button{
+    height: 8%;
+    width: 30%;
+    background-color: blue;
+    border: none;
+    border-radius: 15px;
+    color: white;
+}
+.first{
+height:100% ;
+width:50% ;
+background-color: rgb(36, 121, 121);
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+.first input{
+height:5%;
+width:80% ;
+margin:10px ;
+border:none ;
+background-color: aliceblue;
+color: black;
+outline:none ;
+border-radius:3px ;
+
+}
+.first h1{
+margin-top:-70px ;
+color:white ;
+}
+.first button{
+height:5% ;
+width:50% ;
+background-color:burlywood ;
+border:none ;
+color:white; 
+font-size:20px ;
+border-radius:5px ;
+margin:30px ;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.first p{
+font-size:20px ;
+color:burlywood ;
+margin-bottom:-10px ;
+}

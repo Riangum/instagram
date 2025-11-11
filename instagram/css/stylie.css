@@ -1,0 +1,80 @@
+body{
+padding:0 ;
+margin:0 ;
+box-sizing: border-box;
+}
+.main{
+height:100vh ;
+width:100% ;
+background-color: black;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+.top{
+height:70% ;
+width:30% ;
+border: 1px solid white  ;
+margin-bottom:10px ;
+color:white ;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+.top input{
+height:8% ;
+width:80% ;
+margin: 10px;
+
+}
+.top h1{
+margin-top:-50px ;
+
+}
+
+.top button{
+height:8% ;
+width: 80%;
+background-color: rgb(0, 238, 255);
+color: white;
+border-radius: 30px;
+border:none ;
+}
+.top h2{
+font-weight:100 ;
+font-size:20px ;
+
+}
+.top p{
+color: aquamarine;
+font-size:20px ;
+
+
+}
+.top h3{
+font-weight: 100;
+
+}
+
+
+
+
+
+.bottom{
+height:10% ;
+width:30% ;
+margin: 10px;
+border:1px solid white ;
+color:white ;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+.bottom p{
+font-size:20px ;
+
+
+}

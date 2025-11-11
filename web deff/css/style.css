@@ -1,0 +1,76 @@
+body{
+padding: 0;
+margin:0 ;
+box-sizing: border-box;
+}
+.main{
+height:100vh ;
+width:100% ;
+background-image:url(/images/pexels-larissafarber-33794541.jpg) ;
+background-size: cover;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.white{
+height: 70%;
+width:30% ;
+background-color:transparent ;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+backdrop-filter:blur(20px)  ;
+}
+.white input{
+height: 10%;
+width: 80%;
+margin: 10px; ;
+border:none ;
+background-color: azure;
+color: brown;
+outline:none;
+
+
+}
+
+.white input::placeholder{
+color: brown;
+
+
+}
+.white h1{
+margin-top:-80px ;
+
+
+}
+.white h2{
+font-weight: 100;
+
+
+}
+.white button{
+height: 10%;
+width: 80%;
+background-color: rgb(111, 0, 255);
+border:none ;
+color: antiquewhite;
+font-size:30px ;
+
+}
+.white p{
+font-size:20px ;
+margin-bottom:-50px ;
+
+}
+
+
+
+
+
+
+
+
+
+
+
